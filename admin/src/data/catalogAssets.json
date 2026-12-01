@@ -1,0 +1,425 @@
+[
+  {
+    "catalogId": "asset:p_img1",
+    "filename": "p_img1.png",
+    "image": "/products/p_img1.png",
+    "name": "Women's floral off-shoulder top",
+    "description": "Purple floral short-sleeve top with an off-shoulder neckline.",
+    "category": "Women",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img2",
+    "filename": "p_img2.png",
+    "image": "/products/p_img2.png",
+    "name": "Men's pale-pink short-sleeve shirt",
+    "description": "Pale-pink collared short-sleeve shirt, shown from multiple angles.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img2",
+    "filename": "p_img2_2.png",
+    "image": "/products/p_img2_2.png",
+    "name": "Men's pale-pink short-sleeve shirt",
+    "description": "Pale-pink collared short-sleeve shirt, shown from multiple angles.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img2",
+    "filename": "p_img2_3.png",
+    "image": "/products/p_img2_3.png",
+    "name": "Men's pale-pink short-sleeve shirt",
+    "description": "Pale-pink collared short-sleeve shirt, shown from multiple angles.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img2",
+    "filename": "p_img2_4.png",
+    "image": "/products/p_img2_4.png",
+    "name": "Men's pale-pink short-sleeve shirt",
+    "description": "Pale-pink collared short-sleeve shirt, shown from multiple angles.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img3",
+    "filename": "p_img3.png",
+    "image": "/products/p_img3.png",
+    "name": "Child's floral dress",
+    "description": "Light-colored floral dress shown on a child.",
+    "category": "Kids",
+    "subCategory": null
+  },
+  {
+    "catalogId": "asset:p_img4",
+    "filename": "p_img4.png",
+    "image": "/products/p_img4.png",
+    "name": "Men's black graphic T-shirt",
+    "description": "Black short-sleeve T-shirt with a chest graphic.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img5",
+    "filename": "p_img5.png",
+    "image": "/products/p_img5.png",
+    "name": "Women's black graphic T-shirt",
+    "description": "Black short-sleeve T-shirt with a chest graphic, shown on a woman.",
+    "category": "Women",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img6",
+    "filename": "p_img6.png",
+    "image": "/products/p_img6.png",
+    "name": "Child's pink T-shirt",
+    "description": "Pink short-sleeve top shown with a matching skirt.",
+    "category": "Kids",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img7",
+    "filename": "p_img7.png",
+    "image": "/products/p_img7.png",
+    "name": "Men's black jeans",
+    "description": "Black denim-style trousers shown on a model.",
+    "category": "Men",
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img8",
+    "filename": "p_img8.png",
+    "image": "/products/p_img8.png",
+    "name": "Men's cream-and-green pullover",
+    "description": "Long-sleeve cream pullover with a green chest stripe.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img9",
+    "filename": "p_img9.png",
+    "image": "/products/p_img9.png",
+    "name": "Child's light-blue top",
+    "description": "Light-blue short-sleeve top with a small chest graphic.",
+    "category": "Kids",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img10",
+    "filename": "p_img10.png",
+    "image": "/products/p_img10.png",
+    "name": "Men's grey joggers",
+    "description": "Grey tapered jogger-style trousers.",
+    "category": "Men",
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img11",
+    "filename": "p_img11.png",
+    "image": "/products/p_img11.png",
+    "name": "Men's beige-and-burgundy raglan T-shirt",
+    "description": "Short-sleeve two-tone top with burgundy sleeves and chest lettering.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img12",
+    "filename": "p_img12.png",
+    "image": "/products/p_img12.png",
+    "name": "Men's white T-shirt",
+    "description": "Plain white short-sleeve T-shirt.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img13",
+    "filename": "p_img13.png",
+    "image": "/products/p_img13.png",
+    "name": "Women's pale-blue blouse",
+    "description": "Pale-blue short-sleeve blouse with a notched neckline.",
+    "category": "Women",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img14",
+    "filename": "p_img14.png",
+    "image": "/products/p_img14.png",
+    "name": "Child's navy overshirt",
+    "description": "Navy short-sleeve button-front shirt shown over a white top.",
+    "category": "Kids",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img15",
+    "filename": "p_img15.png",
+    "image": "/products/p_img15.png",
+    "name": "Men's navy trousers",
+    "description": "Navy straight-leg trousers shown on a model.",
+    "category": "Men",
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img16",
+    "filename": "p_img16.png",
+    "image": "/products/p_img16.png",
+    "name": "Child's white-and-beige outfit",
+    "description": "White short-sleeve top and beige bottoms shown on a toddler.",
+    "category": "Kids",
+    "subCategory": null
+  },
+  {
+    "catalogId": "asset:p_img17",
+    "filename": "p_img17.png",
+    "image": "/products/p_img17.png",
+    "name": "Men's black athletic joggers",
+    "description": "Black tapered athletic trousers with a side detail.",
+    "category": "Men",
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img18",
+    "filename": "p_img18.png",
+    "image": "/products/p_img18.png",
+    "name": "Child's white graphic T-shirt",
+    "description": "White short-sleeve T-shirt with front lettering.",
+    "category": "Kids",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img19",
+    "filename": "p_img19.png",
+    "image": "/products/p_img19.png",
+    "name": "Men's black T-shirt",
+    "description": "Plain black short-sleeve T-shirt.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img20",
+    "filename": "p_img20.png",
+    "image": "/products/p_img20.png",
+    "name": "Women's patterned wide-leg trousers",
+    "description": "Black-and-white patterned wide-leg trousers.",
+    "category": "Women",
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img21",
+    "filename": "p_img21.png",
+    "image": "/products/p_img21.png",
+    "name": "Women's burgundy cardigan",
+    "description": "Burgundy long-sleeve cardigan with a button front.",
+    "category": "Women",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img22",
+    "filename": "p_img22.png",
+    "image": "/products/p_img22.png",
+    "name": "Blue wide-leg trousers",
+    "description": "Blue wide-leg trousers shown on a model.",
+    "category": null,
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img23",
+    "filename": "p_img23.png",
+    "image": "/products/p_img23.png",
+    "name": "Child's red basketball jersey",
+    "description": "Red sleeveless sports jersey with a front number.",
+    "category": "Kids",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img24",
+    "filename": "p_img24.png",
+    "image": "/products/p_img24.png",
+    "name": "Child's striped short-sleeve shirt",
+    "description": "Light-colored short-sleeve button-front shirt with vertical stripes.",
+    "category": "Kids",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img25",
+    "filename": "p_img25.png",
+    "image": "/products/p_img25.png",
+    "name": "Child's pink sweatshirt",
+    "description": "Pink long-sleeve sweatshirt shown with matching bottoms.",
+    "category": "Kids",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img26",
+    "filename": "p_img26.png",
+    "image": "/products/p_img26.png",
+    "name": "Women's denim jacket",
+    "description": "Light-blue denim jacket shown over a light top.",
+    "category": "Women",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img28",
+    "filename": "p_img28.png",
+    "image": "/products/p_img28.png",
+    "name": "Men's yellow padded jacket",
+    "description": "Yellow quilted zip-front jacket.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img31",
+    "filename": "p_img31.png",
+    "image": "/products/p_img31.png",
+    "name": "Men's white graphic T-shirt",
+    "description": "White short-sleeve T-shirt with a blue chest graphic.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img34",
+    "filename": "p_img34.png",
+    "image": "/products/p_img34.png",
+    "name": "Women's grey short-sleeve top",
+    "description": "Grey short-sleeve top with a small chest graphic.",
+    "category": "Women",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img35",
+    "filename": "p_img35.png",
+    "image": "/products/p_img35.png",
+    "name": "Blue athletic zip jacket",
+    "description": "Blue zip-front athletic jacket with a contrasting logo.",
+    "category": null,
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img36",
+    "filename": "p_img36.png",
+    "image": "/products/p_img36.png",
+    "name": "Women's pale-pink padded jacket",
+    "description": "Pale-pink padded zip-front jacket.",
+    "category": "Women",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img39",
+    "filename": "p_img39.png",
+    "image": "/products/p_img39.png",
+    "name": "Men's beige button-up shirt",
+    "description": "Beige long-sleeve button-front shirt with a small print.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img40",
+    "filename": "p_img40.png",
+    "image": "/products/p_img40.png",
+    "name": "Men's black padded vest",
+    "description": "Black sleeveless padded zip-front vest.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img41",
+    "filename": "p_img41.png",
+    "image": "/products/p_img41.png",
+    "name": "Men's navy graphic T-shirt",
+    "description": "Navy short-sleeve T-shirt with a chest pocket and graphic.",
+    "category": "Men",
+    "subCategory": "Topwear"
+  },
+  {
+    "catalogId": "asset:p_img43",
+    "filename": "p_img43.png",
+    "image": "/products/p_img43.png",
+    "name": "Blue jeans",
+    "description": "Blue denim-style jeans shown without a model.",
+    "category": null,
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img44",
+    "filename": "p_img44.png",
+    "image": "/products/p_img44.png",
+    "name": "Women's pink jacket",
+    "description": "Pink zip-front jacket shown on a model.",
+    "category": "Women",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img45",
+    "filename": "p_img45.png",
+    "image": "/products/p_img45.png",
+    "name": "Men's green padded jacket",
+    "description": "Green padded zip-front jacket.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img46",
+    "filename": "p_img46.png",
+    "image": "/products/p_img46.png",
+    "name": "Men's navy knit sweater",
+    "description": "Navy long-sleeve knit sweater.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img47",
+    "filename": "p_img47.png",
+    "image": "/products/p_img47.png",
+    "name": "Pink printed trousers",
+    "description": "Pink printed trousers shown without a model.",
+    "category": null,
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img48",
+    "filename": "p_img48.png",
+    "image": "/products/p_img48.png",
+    "name": "Men's light-denim jacket",
+    "description": "Light-blue denim-style button-front jacket.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img49",
+    "filename": "p_img49.png",
+    "image": "/products/p_img49.png",
+    "name": "Black patterned trousers",
+    "description": "Black patterned trousers shown without a model.",
+    "category": null,
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img50",
+    "filename": "p_img50.png",
+    "image": "/products/p_img50.png",
+    "name": "Green bottoms",
+    "description": "Green wide-leg bottoms shown without a model.",
+    "category": null,
+    "subCategory": "Bottomwear"
+  },
+  {
+    "catalogId": "asset:p_img51",
+    "filename": "p_img51.png",
+    "image": "/products/p_img51.png",
+    "name": "Women's pale-pink quilted jacket",
+    "description": "Pale-pink quilted zip-front jacket.",
+    "category": "Women",
+    "subCategory": "Winterwear"
+  },
+  {
+    "catalogId": "asset:p_img52",
+    "filename": "p_img52.png",
+    "image": "/products/p_img52.png",
+    "name": "Men's dark-denim jacket",
+    "description": "Dark-blue denim-style button-front jacket.",
+    "category": "Men",
+    "subCategory": "Winterwear"
+  }
+]

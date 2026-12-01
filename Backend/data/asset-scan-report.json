@@ -1,0 +1,1345 @@
+{
+  "generatedAt": "2026-11-01T13:49:45.533Z",
+  "source": "Frontend/src/assets",
+  "imageCount": 79,
+  "productImageFileCount": 56,
+  "exactDuplicateGroups": [
+    {
+      "canonical": "p_img2.png",
+      "filenames": [
+        "p_img2_1.png",
+        "p_img2.png"
+      ]
+    },
+    {
+      "canonical": "p_img3.png",
+      "filenames": [
+        "p_img3.png",
+        "p_img27.png"
+      ]
+    },
+    {
+      "canonical": "p_img5.png",
+      "filenames": [
+        "p_img5.png",
+        "p_img29.png"
+      ]
+    },
+    {
+      "canonical": "p_img6.png",
+      "filenames": [
+        "p_img6.png",
+        "p_img30.png"
+      ]
+    },
+    {
+      "canonical": "p_img8.png",
+      "filenames": [
+        "p_img8.png",
+        "p_img32.png"
+      ]
+    },
+    {
+      "canonical": "p_img9.png",
+      "filenames": [
+        "p_img9.png",
+        "p_img33.png"
+      ]
+    },
+    {
+      "canonical": "p_img13.png",
+      "filenames": [
+        "p_img13.png",
+        "p_img37.png"
+      ]
+    },
+    {
+      "canonical": "p_img14.png",
+      "filenames": [
+        "p_img14.png",
+        "p_img38.png"
+      ]
+    },
+    {
+      "canonical": "p_img18.png",
+      "filenames": [
+        "p_img18.png",
+        "p_img42.png"
+      ]
+    }
+  ],
+  "exactDuplicateFileCount": 9,
+  "nearDuplicateCandidates": [
+    {
+      "images": [
+        "p_img4.png",
+        "p_img19.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img4.png",
+        "p_img31.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img4.png",
+        "p_img35.png"
+      ],
+      "differenceHashDistance": 6,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img4.png",
+        "p_img40.png"
+      ],
+      "differenceHashDistance": 9,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img4.png",
+        "p_img41.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img6.png",
+        "p_img49.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img7.png",
+        "p_img10.png"
+      ],
+      "differenceHashDistance": 8,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img7.png",
+        "p_img22.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img10.png",
+        "p_img15.png"
+      ],
+      "differenceHashDistance": 9,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img10.png",
+        "p_img17.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img10.png",
+        "p_img28.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img15.png",
+        "p_img22.png"
+      ],
+      "differenceHashDistance": 9,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img15.png",
+        "p_img49.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img17.png",
+        "p_img49.png"
+      ],
+      "differenceHashDistance": 11,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img18.png",
+        "p_img23.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img19.png",
+        "p_img35.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img19.png",
+        "p_img41.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img22.png",
+        "p_img49.png"
+      ],
+      "differenceHashDistance": 11,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img23.png",
+        "p_img42.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img25.png",
+        "p_img31.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img26.png",
+        "p_img39.png"
+      ],
+      "differenceHashDistance": 8,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img30.png",
+        "p_img49.png"
+      ],
+      "differenceHashDistance": 10,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img35.png",
+        "p_img40.png"
+      ],
+      "differenceHashDistance": 11,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img35.png",
+        "p_img41.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img43.png",
+        "p_img47.png"
+      ],
+      "differenceHashDistance": 11,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    },
+    {
+      "images": [
+        "p_img47.png",
+        "p_img49.png"
+      ],
+      "differenceHashDistance": 12,
+      "review": "Visual similarity candidate only; do not merge without confirming the same product."
+    }
+  ],
+  "galleryGroups": {
+    "asset:p_img2": [
+      "p_img2.png",
+      "p_img2_1.png",
+      "p_img2_2.png",
+      "p_img2_3.png",
+      "p_img2_4.png"
+    ]
+  },
+  "ignoredImageFiles": [
+    "about_img.png",
+    "about_img.webp",
+    "bin_icon.png",
+    "cart_icon.png",
+    "contact_img.png",
+    "contact_img.webp",
+    "cross_icon.png",
+    "dropdown_icon.png",
+    "exchange_icon.png",
+    "fashion-hero.png",
+    "fashion-hero.webp",
+    "hero_img.png.png",
+    "hero_img.webp",
+    "logo.png",
+    "menu_icon.png",
+    "profile_icon.png",
+    "quality_icon.png",
+    "razorpay_logo.png",
+    "search_icon.png",
+    "star_dull_icon.png",
+    "star_icon.png",
+    "stripe_logo.png",
+    "support_img.png"
+  ],
+  "images": [
+    {
+      "filename": "about_img.png",
+      "sha256": "100cf89338cad685ee8a0a1f6d7cac44ebc817894060dc8795f544fbce5cd5a1",
+      "width": 1029,
+      "height": 1046,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "about_img.webp",
+      "sha256": "0b6c70d6713093ad5cae9bfd1c89e4e8476b903a4979865300a780026f67b429",
+      "width": 1029,
+      "height": 1046,
+      "format": "webp",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "bin_icon.png",
+      "sha256": "f32013bdea42a7bb032c300bac8d9862176d01d59600b78b0093cb41c997ed43",
+      "width": 38,
+      "height": 38,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "cart_icon.png",
+      "sha256": "920f5e890c80c52aaf0ccb46a2978023bba43da74c0e2eaee32159abf632f722",
+      "width": 36,
+      "height": 39,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "contact_img.png",
+      "sha256": "ba090b7a15f239250d634720973ad8077588271611fadfc9d9c2a5459b91f310",
+      "width": 897,
+      "height": 897,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "contact_img.webp",
+      "sha256": "202b5839ae32154bd666a0456bab8a11939d0c867bb5e1cdd3b156125c582994",
+      "width": 897,
+      "height": 897,
+      "format": "webp",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "cross_icon.png",
+      "sha256": "95265727e20b23c4ea40a2a5bdeba6b81c913af35fe51023177623ed878780e5",
+      "width": 22,
+      "height": 22,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "dropdown_icon.png",
+      "sha256": "5754c4f33884efebb6b6a0f92cdd9ffdcfc3efe09e8d6dad6be9c8100b4ac326",
+      "width": 20,
+      "height": 36,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "exchange_icon.png",
+      "sha256": "e57261c1c4cb018a400b7347b44313c6ed7977d78bd31ee200e16d8663d9e951",
+      "width": 78,
+      "height": 78,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "fashion-hero.png",
+      "sha256": "07cc38cf03b3374e977d04223473a29658d94b7e7580875961cf95be49324201",
+      "width": 904,
+      "height": 688,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "fashion-hero.webp",
+      "sha256": "543d50ed3d3d71ce313f22fa616162a3c613b710e8c8e4889c1729921e1312ac",
+      "width": 904,
+      "height": 688,
+      "format": "webp",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "hero_img.png.png",
+      "sha256": "12bea3c4b09ff2f9b79eb3aa7b0652db56a01c45ea1f74c673121ae974e844ae",
+      "width": 2400,
+      "height": 1792,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "hero_img.webp",
+      "sha256": "947db4e529d9db8cdc2751ec9f02db1947fc225a4dd2586bbcc25e38c255da8f",
+      "width": 2400,
+      "height": 1792,
+      "format": "webp",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "editorial"
+    },
+    {
+      "filename": "logo.png",
+      "sha256": "df2a25bd9a6f95e05eff183ecc9d53e2142963079fb4d31bfa4df37d8eed5d1e",
+      "width": 249,
+      "height": 71,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "menu_icon.png",
+      "sha256": "d908c91d37861082b81892257f85bf30d41222e497794a008eb632c14b4c854c",
+      "width": 74,
+      "height": 54,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "p_img1.png",
+      "sha256": "ac3bf5114262983eb35ceb841d39fce25b05c682b9a3911421b28c5e7c2872ea",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img1",
+      "category": "Women",
+      "subCategory": "Topwear",
+      "visualDescription": "Women's purple floral off-shoulder top",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img2_1.png",
+      "sha256": "c9349b0fb699abb60f45a71506b9b6a703c2d83f436b517bc2620889aa98116e",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img2",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's pale-pink short-sleeve shirt",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img2_2.png",
+      "sha256": "6e65001cf7ec1f90983cbbb31c770fb4e28f66c79f34a9d4bc4afaff5e01d495",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img2",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's pale-pink short-sleeve shirt",
+      "assetType": "product-gallery-view"
+    },
+    {
+      "filename": "p_img2_3.png",
+      "sha256": "0579bfb9ac521f1f566cf8391b272e3388a23b6a9ca835dc7512bc6cedd77ac0",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img2",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's pale-pink short-sleeve shirt",
+      "assetType": "product-gallery-view"
+    },
+    {
+      "filename": "p_img2_4.png",
+      "sha256": "06b02e0358a41ad42b7413272758a649140b1c19987e2d6ea3d5d866be3f02b4",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img2",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's pale-pink short-sleeve shirt",
+      "assetType": "product-gallery-view"
+    },
+    {
+      "filename": "p_img2.png",
+      "sha256": "c9349b0fb699abb60f45a71506b9b6a703c2d83f436b517bc2620889aa98116e",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img2",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's pale-pink short-sleeve shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img3.png",
+      "sha256": "4d7504ccd357e871f2d73a9a8c852e01c56a368ca2cd3d2c39809044ef12cb11",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img3",
+      "category": "Kids",
+      "subCategory": "",
+      "visualDescription": "Child's light-colored floral dress",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img4.png",
+      "sha256": "3af27cc43ed7ee2a9c87d9131f31a8610f611cada0970b31b6d7c4722db7d816",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img4",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's black graphic T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img5.png",
+      "sha256": "d6da51420135263d5ed94441fce9407ac3fc5e6b839e856cf0d29839fe30de5c",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img5",
+      "category": "Women",
+      "subCategory": "Topwear",
+      "visualDescription": "Women's black graphic T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img6.png",
+      "sha256": "6d7afe9f8147b0c161daed20d2cc928f0bd81f248126de83331bea8b568154c2",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img6",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's pink short-sleeve top",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img7.png",
+      "sha256": "63c4a0a12c0f1a4c585343aa0b2fd81fbbe510089e12bcd9d5569e22b1ad3df8",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img7",
+      "category": "Men",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Men's black trousers",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img8.png",
+      "sha256": "48b6225e1ff58c0c0aa8b86a77f2fd44fc7e845258a6c2fd65f44aa63264637b",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img8",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's cream pullover with green chest stripe",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img9.png",
+      "sha256": "82d952da0614dc3e30cc7aedb19a6da574db5cef5b692e7eb8883d9bf34cf636",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img9",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's light-blue short-sleeve top",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img10.png",
+      "sha256": "386a8b09ac10e102d80ec0396020a19ba270a1cc630cdce4b6b4130a94f24ef1",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img10",
+      "category": "Men",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Men's grey jogger-style trousers",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img11.png",
+      "sha256": "0b3f7379b6f08174e60ef920102558204e2f18aae64580fb8aa46a6cb5d9034b",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img11",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's beige-and-burgundy raglan T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img12.png",
+      "sha256": "6466e4ae8911d6ad46f6c66c57ad6722d4a4cc32d32833fba974f41fb27a49e5",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img12",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's white short-sleeve T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img13.png",
+      "sha256": "98fcdabac6572f2a69245951865ded1e453cf2a20e78a752142fb296b861ad0f",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img13",
+      "category": "Women",
+      "subCategory": "Topwear",
+      "visualDescription": "Women's pale-blue short-sleeve blouse",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img14.png",
+      "sha256": "d84d78e6822e1689c58055ead9f6a33f42bbbdded30f999c0676301a48ed947c",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img14",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's navy short-sleeve overshirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img15.png",
+      "sha256": "e46c67642cc4cd58182a8992138b96c13068f13679dcec7b156dacbcbad12eb0",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img15",
+      "category": "Men",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Men's navy trousers",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img16.png",
+      "sha256": "09221d32ddfdfd91a53d3aa195da8892df7d5106cfd2334642e5efa101543180",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img16",
+      "category": "Kids",
+      "subCategory": "",
+      "visualDescription": "Child's white top and beige bottoms",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img17.png",
+      "sha256": "8ffc45f424f44ddb765d22dd72568a05cc0bb8527255cc43386d883a8d14799b",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img17",
+      "category": "Men",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Men's black athletic trousers",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img18.png",
+      "sha256": "e45bb727e2627af822f030170290a9bfb41d171c9ac2116684b3e2669ef4f649",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img18",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's white graphic T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img19.png",
+      "sha256": "3dbb99b3df107d23031665fb10dff6317083fb1135d10835e736e52b26f63e22",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img19",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's black short-sleeve T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img20.png",
+      "sha256": "6bce3fc3a471d23da993472e8ef12f76d262bb65db34c5f5723e10ca2e31cf75",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img20",
+      "category": "Women",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Women's black-and-white patterned trousers",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img21.png",
+      "sha256": "a643b979470663011bd0d41b48438aef11f7afaa2ccbd55430c6cf6453620ec8",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img21",
+      "category": "Women",
+      "subCategory": "Winterwear",
+      "visualDescription": "Women's burgundy cardigan",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img22.png",
+      "sha256": "a07cadccc7d1b56206f44fa70a4a12ff49b987564583cdd1b07a93722a405256",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img22",
+      "category": "",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Blue wide-leg trousers",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img23.png",
+      "sha256": "0b4daac173bdb2cb5b625f7c9b082548a046df6f0aa76a482cc0fb8ac4bb9ccc",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img23",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's red sleeveless sports jersey",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img24.png",
+      "sha256": "b9f820b9ec081db3bca9bc51da8b81e0bd8f4ed358dc80c2c29d3a29136f6f0e",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img24",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's light-colored striped short-sleeve shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img25.png",
+      "sha256": "2956596d6f1408dc318b421bc14d7eaf4dac972d6874cd30293a0e74b5d0e83f",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img25",
+      "category": "Kids",
+      "subCategory": "Winterwear",
+      "visualDescription": "Child's pink sweatshirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img26.png",
+      "sha256": "dac6d030b06af4ae89dfbe6cbc4f32c3b2bd69a73a49d545c2c52e0a9942cf1c",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img26",
+      "category": "Women",
+      "subCategory": "Winterwear",
+      "visualDescription": "Women's light-blue denim jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img27.png",
+      "sha256": "4d7504ccd357e871f2d73a9a8c852e01c56a368ca2cd3d2c39809044ef12cb11",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img3",
+      "category": "Kids",
+      "subCategory": "",
+      "visualDescription": "Child's light-colored floral dress",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img28.png",
+      "sha256": "da73f4bfe91e9f925a691a9f32c99957a2ff92cd5473a1f25b7056c38bcfe2ec",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img28",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's yellow padded jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img29.png",
+      "sha256": "d6da51420135263d5ed94441fce9407ac3fc5e6b839e856cf0d29839fe30de5c",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img5",
+      "category": "Women",
+      "subCategory": "Topwear",
+      "visualDescription": "Women's black graphic T-shirt",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img30.png",
+      "sha256": "6d7afe9f8147b0c161daed20d2cc928f0bd81f248126de83331bea8b568154c2",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img6",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's pink short-sleeve top",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img31.png",
+      "sha256": "56801ca9c3393d0612509e0b59f6347ba7192dbdb27d079dc18574d8709e07ce",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img31",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's white graphic T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img32.png",
+      "sha256": "48b6225e1ff58c0c0aa8b86a77f2fd44fc7e845258a6c2fd65f44aa63264637b",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img8",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's cream pullover with green chest stripe",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img33.png",
+      "sha256": "82d952da0614dc3e30cc7aedb19a6da574db5cef5b692e7eb8883d9bf34cf636",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img9",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's light-blue short-sleeve top",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img34.png",
+      "sha256": "1e5bc8648fdaa45848f98af151d81d9340f7580276bc50aaa1bdd84949fb4996",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img34",
+      "category": "Women",
+      "subCategory": "Topwear",
+      "visualDescription": "Women's grey short-sleeve top",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img35.png",
+      "sha256": "701fb828979b8c65c27c64f3c29e8b9cb31c25655497380499f1925fb87111dd",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img35",
+      "category": "",
+      "subCategory": "Winterwear",
+      "visualDescription": "Blue athletic zip jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img36.png",
+      "sha256": "c77ffd51d6d76e0db098c0bea0a7766dd42026c5b358d2d2a296e8ad7cba7ca9",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img36",
+      "category": "Women",
+      "subCategory": "Winterwear",
+      "visualDescription": "Women's pale-pink padded jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img37.png",
+      "sha256": "98fcdabac6572f2a69245951865ded1e453cf2a20e78a752142fb296b861ad0f",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img13",
+      "category": "Women",
+      "subCategory": "Topwear",
+      "visualDescription": "Women's pale-blue short-sleeve blouse",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img38.png",
+      "sha256": "d84d78e6822e1689c58055ead9f6a33f42bbbdded30f999c0676301a48ed947c",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img14",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's navy short-sleeve overshirt",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img39.png",
+      "sha256": "a823643d74bf70478324d6d2262b07c9359f53c09ba71be215e2dd1540319aff",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img39",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's beige long-sleeve button-front shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img40.png",
+      "sha256": "ce56a567b5080b9ba1c85ef5811bc72f618fb8f12d1297e67e9eacff16631dd7",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img40",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's black padded vest",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img41.png",
+      "sha256": "16ab23196015c8c697e8306cb0a2e544bbf04eeac4e3df4709b269d69b4584df",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img41",
+      "category": "Men",
+      "subCategory": "Topwear",
+      "visualDescription": "Men's navy graphic T-shirt",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img42.png",
+      "sha256": "e45bb727e2627af822f030170290a9bfb41d171c9ac2116684b3e2669ef4f649",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img18",
+      "category": "Kids",
+      "subCategory": "Topwear",
+      "visualDescription": "Child's white graphic T-shirt",
+      "assetType": "exact-duplicate"
+    },
+    {
+      "filename": "p_img43.png",
+      "sha256": "8d8a74f4e502e1c7f3ca10a055dcca23e1f7d61e1cc33f80160074629afae0d3",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img43",
+      "category": "",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Blue jeans shown without a model",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img44.png",
+      "sha256": "03fd0fabf8929dabdb23dd26509ba538df38f61e8bcacd5c9e382fb036c45d94",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img44",
+      "category": "Women",
+      "subCategory": "Winterwear",
+      "visualDescription": "Women's pink zip-front jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img45.png",
+      "sha256": "cd288cbf3fc4dc4e04233dc837729a519d5fad6cd2eb9fd972dab1c0fd215f2a",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img45",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's green padded jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img46.png",
+      "sha256": "d1237d10b224646779cd1261860ffd457eb2212ea40e908b88e84fc05d71f851",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img46",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's navy knit sweater",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img47.png",
+      "sha256": "ca35376036cad92f434f3d6a185d6aadc9f70fab09679a6e7d8562401c86073a",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img47",
+      "category": "",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Pink printed trousers shown without a model",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img48.png",
+      "sha256": "177464f4fc5d4ca62fefd65018903dc08742e5d458fcf95e211a20729f24d7d7",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img48",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's light-blue denim-style jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img49.png",
+      "sha256": "1a8f50ed07ac26aa28e935cf79baa804780331a863d1a3e6ee5ad169a370d2a9",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img49",
+      "category": "",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Black patterned trousers shown without a model",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img50.png",
+      "sha256": "0864916acbd56f6f0486d4534c8d19f509fdc708d2af538b63a8aab612bc7a7e",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img50",
+      "category": "",
+      "subCategory": "Bottomwear",
+      "visualDescription": "Green wide-leg bottoms shown without a model",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img51.png",
+      "sha256": "d2b09baba0a7becbadafc87e1e846b546e53868e12b485f5b712292dd473e203",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img51",
+      "category": "Women",
+      "subCategory": "Winterwear",
+      "visualDescription": "Women's pale-pink quilted jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "p_img52.png",
+      "sha256": "5825fee58f9cac3ca5cc8e402e49c121810ab396ac2f128f09310dc2ac8c88e4",
+      "width": 390,
+      "height": 450,
+      "format": "png",
+      "productPhoto": true,
+      "visualGroup": "asset:p_img52",
+      "category": "Men",
+      "subCategory": "Winterwear",
+      "visualDescription": "Men's dark-blue denim-style jacket",
+      "assetType": "product-photo"
+    },
+    {
+      "filename": "profile_icon.png",
+      "sha256": "3008cba9cd2cc5994e275abb710e4c459a89c44da48282b970586f7c7df553d1",
+      "width": 33,
+      "height": 39,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "quality_icon.png",
+      "sha256": "fdc2bddc9cb923a683f23baf468bc765464d0de84ba667530ec7b95133ebb47b",
+      "width": 75,
+      "height": 75,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "razorpay_logo.png",
+      "sha256": "df765d3e11e6fabf79e9bbdbf811aae0f07624039e11fca628cffb7b7d9ba8c2",
+      "width": 146,
+      "height": 30,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "payment-logo"
+    },
+    {
+      "filename": "search_icon.png",
+      "sha256": "3eae4b00d37508a479b2b8c4c6df0e84a29754c5ffc8dd3d9d12f62ff9fc87ff",
+      "width": 39,
+      "height": 39,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "star_dull_icon.png",
+      "sha256": "d5271924d1b73e1abdcc40cf84f910ed7f846a9eabb890d1329fc29a5c748bd6",
+      "width": 26,
+      "height": 25,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "star_icon.png",
+      "sha256": "6c2c9ab391ef5b213ef91e590a751c29d8dfd4e83336be4d9ddf750763a492be",
+      "width": 26,
+      "height": 25,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    },
+    {
+      "filename": "stripe_logo.png",
+      "sha256": "e0b796439210504cb704c9551d779288686042f45abadf078a8522c3ceb3ab6e",
+      "width": 86,
+      "height": 38,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "payment-logo"
+    },
+    {
+      "filename": "support_img.png",
+      "sha256": "fbe904b097d59d5ff3677c55dabe7524eeaf2cd52c8d8f98679542f69ce5f24c",
+      "width": 65,
+      "height": 65,
+      "format": "png",
+      "productPhoto": false,
+      "visualGroup": "",
+      "category": "",
+      "subCategory": "",
+      "visualDescription": "",
+      "assetType": "interface-or-brand"
+    }
+  ]
+}

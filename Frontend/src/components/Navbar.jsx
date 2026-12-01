@@ -116,7 +116,16 @@ const Navbar = ({ darkMode, setDarkMode }) => { // ১. প্রপস রি�
             aria-label={`Switch to ${darkMode ? 'light' : 'dark'} mode`}
             aria-pressed={darkMode}
           >
-            {darkMode ? '☀️' : '🌙'}
+            {darkMode ? (
+              <svg viewBox='0 0 24 24' className='w-5 h-5' fill='none' aria-hidden='true'>
+                <circle cx='12' cy='12' r='3.5' stroke='currentColor' strokeWidth='1.5'/>
+                <path d='M12 2v2.2M12 19.8V22M22 12h-2.2M4.2 12H2M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5M19.1 19.1l-1.5-1.5M6.4 6.4 4.9 4.9' stroke='currentColor' strokeWidth='1.5' strokeLinecap='round'/>
+              </svg>
+            ) : (
+              <svg viewBox='0 0 24 24' className='w-5 h-5' fill='none' aria-hidden='true'>
+                <path d='M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z' stroke='currentColor' strokeWidth='1.5' strokeLinejoin='round'/>
+              </svg>
+            )}
           </button>
 
           <button type='button' onClick={openSearch} aria-label='Search products'>

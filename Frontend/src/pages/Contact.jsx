@@ -3,6 +3,7 @@ import axios from 'axios'
 import { assets } from '../assets/assets'
 import NewsletterBox from '../components/NewsletterBox'
 import { ShopContext } from '../context/shop-context'
+import { toast } from '../utils/notifications'
 
 const Contact = () => {
   const { backendUrl } = useContext(ShopContext)
@@ -20,6 +21,7 @@ const Contact = () => {
     if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 10) {
       setFormError(true)
       setFormMessage('Please enter your name, a valid email address, and a message.')
+      toast.error('Please enter a valid name, email address, and message.')
       return
     }
 
@@ -34,9 +36,12 @@ const Contact = () => {
       form.reset()
       setFormError(false)
       setFormMessage(response.data.message || 'Your message has been received.')
+      toast.success(response.data.message || 'Your message has been received.')
     } catch (error) {
       setFormError(true)
-      setFormMessage(error.response?.data?.message || error.message || 'Unable to send your message.')
+      const message = error.response?.data?.message || error.message || 'Unable to send your message.'
+      setFormMessage(message)
+      toast.error(message)
     } finally {
       setSubmitting(false)
     }

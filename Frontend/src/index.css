@@ -230,6 +230,131 @@ html.dark textarea::placeholder {
   color: #a9a69d;
 }
 
+html.dark .site-header {
+  border-bottom-color: #3a3b35;
+  background: rgb(23 24 21 / 96%);
+  color: #f0eee8;
+  box-shadow: 0 8px 26px rgb(0 0 0 / 18%);
+}
+
+html.dark .site-nav,
+html.dark .site-nav a,
+html.dark .site-actions,
+html.dark .site-actions button,
+html.dark .site-actions a {
+  color: #f0eee8;
+}
+
+html.dark .site-actions svg,
+html.dark .mobile-menu-trigger img,
+html.dark .mobile-menu img {
+  filter: invert(1);
+  stroke: #f0eee8;
+  color: #f0eee8;
+}
+
+html.dark .site-actions img {
+  filter: brightness(0) invert(1);
+}
+
+html.dark .site-actions .wishlist-nav-link svg {
+  filter: none;
+  stroke: #f0eee8;
+  color: #f0eee8;
+}
+
+html.dark .site-actions button:hover,
+html.dark .site-actions a:hover,
+html.dark .site-nav a:hover {
+  color: #d7b996;
+}
+
+html.dark .site-logo img {
+  filter: brightness(0) invert(1);
+  opacity: 0.96;
+}
+
+html.dark .dropdown-menu,
+html.dark .dropdown-menu > div,
+html.dark .mobile-menu {
+  border-color: #3a3b35;
+  background: #22231f;
+  color: #e8e5de;
+}
+
+html.dark .dropdown-menu a,
+html.dark .dropdown-menu button,
+html.dark .mobile-menu-link {
+  color: #e8e5de;
+}
+
+html.dark .bg-gray-50,
+html.dark .bg-gray-100,
+html.dark .bg-slate-50,
+html.dark .bg-slate-100,
+html.dark .bg-zinc-100,
+html.dark .bg-zinc-200 {
+  background-color: #22231f;
+  color: #f0eee8;
+}
+
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-zinc-200 {
+  border-color: #3a3b35;
+}
+
+html.dark .shadow-lg,
+html.dark .shadow-md,
+html.dark .shadow-sm {
+  box-shadow: 0 14px 36px rgb(0 0 0 / 28%);
+}
+
+.Toastify__toast-container {
+  z-index: 9999;
+}
+
+.averon-toast {
+  min-height: 56px;
+  align-items: center;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.45;
+  animation: averon-toast-in 220ms ease-out;
+}
+
+.Toastify__toast--success {
+  border-left: 4px solid #61765b;
+}
+
+.Toastify__toast--error {
+  border-left: 4px solid #a64e4e;
+}
+
+.Toastify__toast--warning {
+  border-left: 4px solid #b98a45;
+}
+
+.Toastify__toast--info {
+  border-left: 4px solid #4f7891;
+}
+
+.Toastify__close-button {
+  align-self: flex-start;
+  opacity: 0.82;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1;
+}
+
+@keyframes averon-toast-in {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

@@ -135,7 +135,7 @@ const ShopContextProvider = ({ children }) => {
     );
 
     const updateQuantity = async (itemId, size, quantity) => {
-        if (!Number.isSafeInteger(quantity) || quantity < 0 || quantity > 50) return;
+        if (!Number.isSafeInteger(quantity) || quantity < 0 || quantity > 50) return false;
         const product = products.find((item) => item._id === itemId);
         const quantityForOtherSizes = Object.entries(cartItems[itemId] || {}).reduce(
             (total, [cartSize, currentQuantity]) =>
@@ -144,7 +144,7 @@ const ShopContextProvider = ({ children }) => {
         );
         if (quantity > 0 && Number.isSafeInteger(product?.stock) && quantityForOtherSizes + quantity > product.stock) {
             toast.error("Requested quantity exceeds available stock");
-            return;
+            return false;
         }
 
         if (token) {
@@ -152,13 +152,14 @@ const ShopContextProvider = ({ children }) => {
                 const response = await axios.post(`${backendUrl}/api/cart/update`, { itemId, size, quantity }, { headers: { token } });
                 if (!response.data.success) {
                     toast.error(response.data.message);
-                    return;
+                    return false;
                 }
                 setCartItems(response.data.cartData);
-                return;
+                toast.success(quantity === 0 ? "Removed from your cart" : "Cart quantity updated");
+                return true;
             } catch (error) {
                 toast.error(error.response?.data?.message || error.message);
-                return;
+                return false;
             }
         }
 
@@ -173,12 +174,20 @@ const ShopContextProvider = ({ children }) => {
             }
             return cartData;
         });
+        toast.success(quantity === 0 ? "Removed from your cart" : "Cart quantity updated");
+        return true;
     };
 
     const toggleWishlist = (itemId) => {
-        setWishlistItems((current) => current.includes(itemId)
-            ? current.filter((savedId) => savedId !== itemId)
-            : [...current, itemId]);
+        setWishlistItems((current) => {
+            const isSaved = current.includes(itemId);
+            if (isSaved) {
+                toast.success("Removed from your wishlist");
+                return current.filter((savedId) => savedId !== itemId);
+            }
+            toast.success("Saved to your wishlist");
+            return [...current, itemId];
+        });
     };
 
     const getCartAmount = () => Object.entries(cartItems).reduce((total, [itemId, sizes]) => {

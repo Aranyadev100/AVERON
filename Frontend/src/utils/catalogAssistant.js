@@ -278,6 +278,18 @@ export const getCatalogReply = async (question, context) => {
   }
 
   if (/\b(cart|bag)\b|কার্ট/.test(query)) {
+    if (/\b(remove|delete|take out|clear)\b|সরান|বাতিল/.test(query)) {
+      const cartProductIds = Object.keys(context.cartItems || {})
+      const cartProducts = cartProductIds.map((id) => products.find((product) => product._id === id)).filter(Boolean)
+      const suggestions = cartProducts.length ? cartProducts : products.filter((product) => previousIds.includes(product._id))
+      if (suggestions.length) {
+        return {
+          text: say('Choose a listed piece below to remove it from your cart.', 'নিচের তালিকা থেকে একটি পণ্য বেছে নিয়ে আপনার কার্ট থেকে সরান।'),
+          productIds: productIds(suggestions),
+          allowCartRemoval: true,
+        }
+      }
+    }
     const hasItems = context.cartCount > 0
     return {
       text: hasItems

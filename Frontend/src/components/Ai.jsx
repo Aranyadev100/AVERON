@@ -52,6 +52,8 @@ const Ai = () => {
     getCartCount,
     getCartAmount,
     addToCart,
+    updateQuantity,
+    cartItems,
     wishlistItems,
     toggleWishlist,
     token,
@@ -147,11 +149,13 @@ const Ai = () => {
     currency,
     cartCount: getCartCount(),
     cartAmount: getCartAmount(),
+    cartItems,
     token,
     backendUrl,
     history,
   }), [
     backendUrl,
+    cartItems,
     currency,
     getCartAmount,
     getCartCount,
@@ -268,6 +272,38 @@ const Ai = () => {
     })].slice(-40))
   }
 
+  const handleRemoveFromCart = async (product) => {
+    const sizes = Object.entries(cartItems[product._id] || {})
+      .filter(([, quantity]) => Number(quantity) > 0)
+      .map(([size]) => size)
+
+    if (!sizes.length || addingProductId) return
+
+    setAddingProductId(product._id)
+    try {
+      const results = await Promise.all(sizes.map((size) => updateQuantity(product._id, size, 0)))
+      if (results.every(Boolean)) {
+        setMessages((current) => [...current, createMessage({
+          sender: 'assistant',
+          text: `${product.name} was removed from your cart.`,
+        })].slice(-40))
+      } else {
+        setMessages((current) => [...current, createMessage({
+          sender: 'assistant',
+          text: 'I couldn’t remove that piece completely. Please verify your Cart page.',
+        })].slice(-40))
+      }
+    } catch (error) {
+      console.error('Unable to remove the selected product from the shopping assistant.', error.message)
+      setMessages((current) => [...current, createMessage({
+        sender: 'assistant',
+        text: 'I couldn’t remove that piece. Please try again from your Cart page.',
+      })].slice(-40))
+    } finally {
+      setAddingProductId('')
+    }
+  }
+
   return (
     <div className='averon-chatbot'>
       <AnimatePresence>
@@ -364,6 +400,16 @@ const Ai = () => {
                                 onClick={() => handleWishlistAction(product)}
                               >
                                 {wishlistItems.includes(product._id) ? 'Remove from Wishlist' : 'Save to Wishlist'}
+                              </button>
+                            )}
+                            {message.allowCartRemoval && (
+                              <button
+                                type='button'
+                                className='chat-wishlist-action'
+                                onClick={() => handleRemoveFromCart(product)}
+                                disabled={Boolean(addingProductId)}
+                              >
+                                {addingProductId === product._id ? 'Removing…' : 'Remove from Cart'}
                               </button>
                             )}
                           </div>

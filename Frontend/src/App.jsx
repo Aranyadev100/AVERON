@@ -41,13 +41,13 @@ const App = () => {
     <div className='px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw] transition-colors duration-300'>
       <ToastContainer
         position='top-right'
-        autoClose={4000}
+        autoClose={4500}
         limit={3}
         newestOnTop
-        closeOnClick
+        closeOnClick={true}
         pauseOnHover
         pauseOnFocusLoss
-        draggable
+        draggable={false}
         theme={darkMode ? 'dark' : 'light'}
         toastClassName='averon-toast'
       />

@@ -28,7 +28,8 @@ const Collection = () => {
   const [selectedSizes, setSelectedSizes] = useState([])
   const [selectedColors, setSelectedColors] = useState([])
   const [priceRange, setPriceRange] = useState({ min: '', max: '' })
-  const [sortType, setSortType] = useState(searchParams.get('sort') === 'latest' ? 'latest' : 'relevant')
+  const requestedSort = searchParams.get('sort')
+  const sortType = ['latest', 'low-high', 'high-low'].includes(requestedSort) ? requestedSort : 'relevant'
   const categories = useMemo(() => [...new Set([
     ...defaultCategories,
     ...products.map((item) => item.category).filter(Boolean),
@@ -114,7 +115,6 @@ const Collection = () => {
     setSelectedSizes([])
     setSelectedColors([])
     setPriceRange({ min: '', max: '' })
-    setSortType('relevant')
     setSearch('')
     setPage(1)
   }
@@ -304,10 +304,9 @@ const Collection = () => {
               <select aria-label='Sort products' value={sortType} onChange={(event) => {
                 const nextSort = event.target.value
                 const params = new URLSearchParams(searchParams)
-                if (nextSort === 'latest') params.set('sort', nextSort)
+                if (nextSort !== 'relevant') params.set('sort', nextSort)
                 else params.delete('sort')
                 setSearchParams(params, { replace: true })
-                setSortType(nextSort)
                 setPage(1)
               }}>
                 <option value='relevant'>Recommended</option>

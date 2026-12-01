@@ -162,7 +162,6 @@ const mergeCart = async (req, res) => {
         const cartData = user.cartData && typeof user.cartData === "object" && !Array.isArray(user.cartData)
             ? structuredClone(user.cartData)
             : {};
-        const quantitiesByProduct = new Map();
         for (const { itemId, size, quantity } of guestItems) {
             cartData[itemId] = cartData[itemId] && typeof cartData[itemId] === "object" && !Array.isArray(cartData[itemId])
                 ? { ...cartData[itemId] }
@@ -170,10 +169,19 @@ const mergeCart = async (req, res) => {
             const existingQuantity = Number.isSafeInteger(cartData[itemId][size]) && cartData[itemId][size] > 0
                 ? cartData[itemId][size]
                 : 0;
-            cartData[itemId][size] = Math.min(50, existingQuantity + quantity);
-            quantitiesByProduct.set(itemId, (quantitiesByProduct.get(itemId) || 0) + cartData[itemId][size]);
+            const mergedQuantity = existingQuantity + quantity;
+            if (mergedQuantity > 50) {
+                return res.status(400).json({ success: false, message: "Maximum quantity reached" });
+            }
+            cartData[itemId][size] = mergedQuantity;
         }
-        for (const [itemId, quantity] of quantitiesByProduct) {
+        for (const [itemId, sizes] of Object.entries(cartData)) {
+            if (!productIds.includes(itemId)) continue;
+            const quantity = Object.values(sizes).reduce(
+                (total, currentQuantity) =>
+                    total + (Number.isSafeInteger(currentQuantity) && currentQuantity > 0 ? currentQuantity : 0),
+                0
+            );
             const product = productsById.get(itemId);
             if (Number.isSafeInteger(product.stock) && quantity > product.stock) {
                 return res.status(409).json({ success: false, message: `${product.name} has fewer items in stock than your cart requests` });

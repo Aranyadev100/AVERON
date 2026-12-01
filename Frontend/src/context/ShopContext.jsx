@@ -201,8 +201,37 @@ const ShopContextProvider = ({ children }) => {
     }, [getProductsData]);
 
     useEffect(() => {
-        if (token) getUserCart(token);
-    }, [getUserCart, token]);
+        if (!token) return;
+
+        const guestCart = (() => {
+            try {
+                const parsedCart = JSON.parse(localStorage.getItem("guestCart") || "{}");
+                return parsedCart && typeof parsedCart === "object" && !Array.isArray(parsedCart)
+                    ? parsedCart
+                    : null;
+            } catch {
+                localStorage.removeItem("guestCart");
+                return null;
+            }
+        })();
+
+        if (guestCart && Object.keys(guestCart).length > 0) {
+            axios.post(`${backendUrl}/api/cart/merge`, { cartData: guestCart }, { headers: { token } })
+                .then((response) => {
+                    if (response.data.success) {
+                        setCartItems(response.data.cartData);
+                        localStorage.removeItem("guestCart");
+                        return;
+                    }
+                    toast.error(response.data.message || "Unable to merge your cart");
+                })
+                .catch((error) => {
+                    toast.error(error.response?.data?.message || "Unable to merge your saved guest cart");
+                });
+        } else {
+            getUserCart(token);
+        }
+    }, [backendUrl, getUserCart, token]);
 
     useEffect(() => {
         if (!token && !localStorage.getItem("token")) {

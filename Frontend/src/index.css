@@ -350,6 +350,109 @@ html.dark .shadow-sm {
   opacity: 1;
 }
 
+html.dark .editorial-page,
+html.dark .account-page,
+html.dark .orders-page,
+html.dark .cart-page,
+html.dark .checkout-page,
+html.dark .collection-page,
+html.dark .product-detail,
+html.dark .auth-page {
+  color: #e8e5de;
+}
+
+html.dark .auth-page,
+html.dark .account-overview,
+html.dark .account-shortcuts a,
+html.dark .order-card,
+html.dark .cart-summary,
+html.dark .checkout-summary > div,
+html.dark .checkout-payment-option,
+html.dark .collection-state,
+html.dark .about-values,
+html.dark .value-card,
+html.dark .values-grid,
+html.dark .contact-form,
+html.dark .account-edit,
+html.dark .checkout-details,
+html.dark .product-description-panel {
+  border-color: #3a3b35;
+  background: #22231f;
+  color: #e8e5de;
+}
+
+html.dark .cart-line-item,
+html.dark .order-card-header,
+html.dark .order-details,
+html.dark .order-total-row,
+html.dark .collection-heading,
+html.dark .collection-filters,
+html.dark .filter-group,
+html.dark .policy-row,
+html.dark .site-footer,
+html.dark .footer-bottom {
+  border-color: #3a3b35;
+}
+
+html.dark .collection-category-nav button,
+html.dark .sort-control,
+html.dark .filter-option,
+html.dark .filter-toggle,
+html.dark .collection-pagination button,
+html.dark .account-sidebar,
+html.dark .account-sidebar a,
+html.dark .account-sidebar button,
+html.dark .order-date,
+html.dark .order-total-row,
+html.dark .cart-line-item,
+html.dark .product-description,
+html.dark .product-color-label,
+html.dark .product-category,
+html.dark .product-perks,
+html.dark .product-size-heading,
+html.dark .contact-info,
+html.dark .careers-note {
+  color: #c9c6bd;
+}
+
+html.dark .collection-category-nav button {
+  border-color: #45463f;
+  background: #22231f;
+  color: #e8e5de;
+}
+
+html.dark .collection-category-nav button.is-selected {
+  border-color: #d9c8b1;
+  background: #d9c8b1;
+  color: #1b211c;
+}
+
+html.dark .product-card-name,
+html.dark .product-card-price,
+html.dark .product-information h1,
+html.dark .product-price,
+html.dark .collection-heading h1,
+html.dark .editorial-heading h1,
+html.dark .cart-heading h1,
+html.dark .account-heading h1,
+html.dark .auth-form h2,
+html.dark .collection-state h2 {
+  color: #f0eee8;
+}
+
+html.dark .product-sizes button,
+html.dark .product-quantity-control input {
+  border-color: #45463f;
+  background: #22231f;
+  color: #f0eee8;
+}
+
+html.dark .product-sizes button.is-selected {
+  border-color: #d9c8b1;
+  background: #d9c8b1;
+  color: #1b211c;
+}
+
 @keyframes averon-toast-in {
   from { opacity: 0; transform: translateX(18px); }
   to { opacity: 1; transform: translateX(0); }

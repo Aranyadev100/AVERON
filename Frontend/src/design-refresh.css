@@ -1376,6 +1376,10 @@ html.dark .site-header {
   background: rgb(25 26 23 / 96%);
 }
 
+html.dark .site-announcement {
+  background: #1d3028;
+}
+
 html.dark .site-nav,
 html.dark .site-actions,
 html.dark .mobile-menu-link {
